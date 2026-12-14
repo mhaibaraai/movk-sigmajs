@@ -1,6 +1,6 @@
 # Composable catalog
 
-All composables are auto-imported and must be called inside a child component mounted under `<SigmaGraph>` — they read a Vue `inject()` context that only exists in its subtree. Full docs: `https://sigma.mhaibaraai.cn/docs/composables/*`.
+All composables are auto-imported and must be called inside a child component mounted under `<SigmaGraph>` — they read a Vue `inject()` context that only exists in its subtree. Full docs: `https://sigma.mhaibaraai.me/docs/composables/*`.
 
 ## Base
 
