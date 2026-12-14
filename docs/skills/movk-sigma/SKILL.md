@@ -20,7 +20,7 @@ description: |
 - `settings` passes through to sigma whole — no field whitelist, no filtering of unknown keys.
 - `sigma` and `graphology` stay peer dependencies; import their types directly, never through `@movk/sigma`.
 
-When you need exact, current props or APIs, query the docs MCP at `https://sigma.mhaibaraai.cn/mcp` (tools `list-sigma-capabilities`, `get-component`, `get-sigma-styles-schema`) or read `https://sigma.mhaibaraai.cn/llms.txt`. Do not invent prop names.
+When you need exact, current props or APIs, query the docs MCP at `https://sigma.mhaibaraai.me/mcp` (tools `list-sigma-capabilities`, `get-component`, `get-sigma-styles-schema`) or read `https://sigma.mhaibaraai.me/llms.txt`. Do not invent prop names.
 
 ## Install and configure
 
