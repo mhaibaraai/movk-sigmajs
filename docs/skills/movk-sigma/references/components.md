@@ -1,6 +1,6 @@
 # Component catalog
 
-All components carry the `Sigma` prefix by default (configurable via the module's `prefix` option). Full docs: `https://sigma.mhaibaraai.cn/docs/components/*`.
+All components carry the `Sigma` prefix by default (configurable via the module's `prefix` option). Full docs: `https://sigma.mhaibaraai.me/docs/components/*`.
 
 ## Core
 

@@ -1,9 +1,9 @@
-[![Movk Sigma](https://sigma.mhaibaraai.cn/og-image.png)](https://sigma.mhaibaraai.cn/)
+[![Movk Sigma](https://sigma.mhaibaraai.me/og-image.png)](https://sigma.mhaibaraai.me/)
 
 > 基于 sigma v4 与 graphology 的知识图谱可视化 Nuxt 模块 —— 用 `SigmaGraph` 等组件与 composables 声明式组合渲染、交互、布局与分析，面向 1000+ 节点的大规模图谱。封装是加法，不是围墙：`useSigma()` 返回原生 `Sigma` 与 `Graph` 实例，`settings` 整体透传，`sigma` 与 `graphology` 始终是 peer 依赖。
 
-[![Install MCP in Cursor](https://sigma.mhaibaraai.cn/mcp/badge.svg)](https://sigma.mhaibaraai.cn/mcp/deeplink)
-[![Install MCP in VS Code](https://sigma.mhaibaraai.cn/mcp/badge.svg?ide=vscode)](https://sigma.mhaibaraai.cn/mcp/deeplink?ide=vscode)
+[![Install MCP in Cursor](https://sigma.mhaibaraai.me/mcp/badge.svg)](https://sigma.mhaibaraai.me/mcp/deeplink)
+[![Install MCP in VS Code](https://sigma.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://sigma.mhaibaraai.me/mcp/deeplink?ide=vscode)
 
 [![TypeScript](https://img.shields.io/badge/TypeScript-Ready-blue.svg)](https://www.typescriptlang.org/)
 [![Nuxt](https://img.shields.io/badge/Nuxt-4-00DC82.svg)](https://nuxt.com/)
@@ -12,7 +12,7 @@
 [![npm downloads][npm-downloads-src]][npm-downloads-href]
 [![License][license-src]][license-href]
 
-- 📖 [在线文档](https://sigma.mhaibaraai.cn)
+- 📖 [在线文档](https://sigma.mhaibaraai.me)
 
 ## ✨ 特性
 

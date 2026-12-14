@@ -17,7 +17,7 @@ export default defineNuxtConfig({
 
   $production: {
     site: {
-      url: 'https://sigma.mhaibaraai.cn'
+      url: 'https://sigma.mhaibaraai.me'
     },
     content: {
       database: { type: 'd1', bindingName: 'DB' }
@@ -92,7 +92,7 @@ export default defineNuxtConfig({
   },
 
   llms: {
-    domain: 'https://sigma.mhaibaraai.cn',
+    domain: 'https://sigma.mhaibaraai.me',
     title: 'Movk Sigma',
     description: '基于 sigma v4 的知识图谱可视化 Nuxt 模块，为 Vue 3 / Nuxt 4 提供声明式组件与 composables。',
     full: {
