@@ -15,4 +15,4 @@
 - [ ] `pnpm lint` 与 `pnpm typecheck` 通过
 - [ ] `pnpm test` 通过，新逻辑已补测试
 - [ ] 改动组件或 composables 时已在 playground 中验证
-- [ ] 改动用户可见行为时已更新文档与 `docs/skills`
+- [ ] 改动用户可见行为时已更新文档与 `mhaibaraai/skills` 中的 `movk-sigma`

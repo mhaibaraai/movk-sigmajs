@@ -14,8 +14,8 @@ const conventions: Convention[] = [
   },
   {
     topic: 'Injection scope',
-    rule: 'useSigma() and every other composable (useSigmaCamera, useSigmaSelection, useSigmaEvents, ...) must be called inside a child component mounted under <SigmaGraph>, never in the same component that renders SigmaGraph itself.',
-    why: 'They read a Vue inject() context that SigmaGraph provides to its subtree; calling them outside it returns null/throws.'
+    rule: 'Call useSigma() and injection-dependent helpers in descendants of SigmaGraph. Outside it, use useSigmaById(id), useSigmaIds() or useSigmaGraph(graph) with an explicit graph.',
+    why: 'The provider is visible to descendants. Registry lookups are reactive and may have no mounted instance.'
   },
   {
     topic: 'Container height',

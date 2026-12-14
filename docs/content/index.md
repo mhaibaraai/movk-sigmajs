@@ -18,7 +18,7 @@ orientation: horizontal
 ---
 transition: { duration: 0.6, delay: 0.3 }
 ---
-基于 sigma v4 的 Nuxt 模块，11 个组件、16 个 composables、7 个工具函数，覆盖渲染、交互、布局、分析与 DOM 覆盖层，面向 1000+ 节点的大规模图谱。封装是加法，不是围墙——原生 `Sigma` 与 `Graph` 实例始终直达。
+支持 Nuxt 和 Vue + Vite，提供 11 个组件和 17 个组合式函数，覆盖渲染、交互、布局、分析与 DOM 覆盖层，面向 1000+ 节点的大规模图谱。封装是加法，不是围墙——原生 `Sigma` 与 `Graph` 实例始终直达。
 :::
 
 #links

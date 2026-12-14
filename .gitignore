@@ -32,3 +32,5 @@ logs
 
 playgrounds/vite/auto-imports.d.ts
 playgrounds/vite/components.d.ts
+
+/docs/.agent-skills/

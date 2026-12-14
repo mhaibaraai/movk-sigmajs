@@ -1,6 +1,6 @@
 [![Movk Sigma](https://sigma.mhaibaraai.me/og-image.png)](https://sigma.mhaibaraai.me/)
 
-> 基于 sigma v4 与 graphology 的知识图谱可视化 Nuxt 模块 —— 用 `SigmaGraph` 等组件与 composables 声明式组合渲染、交互、布局与分析，面向 1000+ 节点的大规模图谱。封装是加法，不是围墙：`useSigma()` 返回原生 `Sigma` 与 `Graph` 实例，`settings` 整体透传，`sigma` 与 `graphology` 始终是 peer 依赖。
+> 支持 Nuxt 与 Vue + Vite 的知识图谱组件库，基于 sigma v4 和 graphology —— 用 `SigmaGraph` 等组件与 composables 声明式组合渲染、交互、布局与分析，面向 1000+ 节点的大规模图谱。封装是加法，不是围墙：`useSigma()` 返回原生 `Sigma` 与 `Graph` 实例，`settings` 整体透传，`sigma` 与 `graphology` 始终是 peer 依赖。
 
 [![Install MCP in Cursor](https://sigma.mhaibaraai.me/mcp/badge.svg)](https://sigma.mhaibaraai.me/mcp/deeplink)
 [![Install MCP in VS Code](https://sigma.mhaibaraai.me/mcp/badge.svg?ide=vscode)](https://sigma.mhaibaraai.me/mcp/deeplink?ide=vscode)

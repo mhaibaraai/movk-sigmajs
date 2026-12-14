@@ -1,4 +1,5 @@
 import pkg from '../package.json'
+import prepareSkills, { skillsDir } from './prepare-skills.mjs'
 
 const chatModel = process.env.NUXT_PUBLIC_AI_CHAT_MODEL || 'cloudflare/@cf/qwen/qwen3.8-27b'
 const localD1Id = '00000000-0000-0000-0000-000000000000'
@@ -86,6 +87,14 @@ export default defineNuxtConfig({
     }
   },
 
+  hooks: {
+    'modules:before': prepareSkills
+  },
+
+  agentDiscovery: {
+    skills: { dir: skillsDir }
+  },
+
   aiChat: {
     model: chatModel,
     models: [chatModel]
@@ -97,7 +106,7 @@ export default defineNuxtConfig({
     description: '基于 sigma v4 的知识图谱可视化 Nuxt 模块，为 Vue 3 / Nuxt 4 提供声明式组件与 composables。',
     full: {
       title: 'Movk Sigma — 声明式知识图谱可视化组件库',
-      description: '基于 sigma v4 与 graphology 的 Nuxt 模块完整文档：11 个组件（渲染、覆盖层、控件）、16 个 composables（相机、选中、邻域、拖拽、搜索、过滤、布局、指标、导出）与 7 个工具函数（增量 diff、styles 合成、标签方位与档位、SDF 形状、渲染原语声明）的全部 API 与示例。'
+      description: '支持 Nuxt 和 Vue + Vite 的 sigma v4 与 graphology 组件库完整文档：11 个组件（渲染、覆盖层、控件）、17 个 composables（相机、选中、邻域、拖拽、搜索、过滤、布局、指标、导出）与工具函数（增量 diff、styles 合成、标签方位与档位、SDF 形状、渲染原语声明）的全部 API 与示例。'
     },
     notes: ['sigma', 'sigmajs', 'sigma-v4', 'graphology', 'nuxt', 'nuxt4', 'vue', 'vue3', 'webgl', 'knowledge-graph', 'network-visualization', 'force-atlas2', 'community-detection', 'composables', 'declarative', 'auto-import', 'SSR 下 sigma 各子路径必须动态 import，useSigma() 必须在 SigmaGraph 子树内调用，settings 整体透传，styles 需 composeStyles 合成']
   },
